@@ -1251,4 +1251,3 @@ function ScrollToTopButton() {
       <ArrowUp size={24} />
     </button>
   );
-}
